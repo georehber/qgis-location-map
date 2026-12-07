@@ -1,0 +1,19 @@
+[general]
+name=GeoRehber Location Map
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+description=Creates a print-ready location map for an area: elevation classes, hillshade, inset map, legend, scale bar and grid.
+about=Pick an area (a province, district or any polygon) and a DEM. The plugin clips the DEM, classifies elevation with natural breaks (Jenks), computes a hillshade and builds an A4 landscape layout with title, legend, scale bar, north arrow, coordinate grid, an inset map made from your own polygon layer and a footer. Geographic DEMs (EPSG:4326) are reprojected to the local UTM zone so slope, hillshade and scale are correct. Work runs in the background with progress and cancel. Optional PNG/PDF export at 300 dpi. Your other layers and your selection are never changed. Uses only libraries bundled with QGIS (GDAL, NumPy), no extra installs.
+    Bir alan (il, ilçe veya herhangi bir poligon) ve bir DEM seçin. Eklenti DEM'i keser, yüksekliği doğal kırılmalarla (Jenks) sınıflandırır, gölgelendirme üretir ve başlık, lejant, ölçek, yön oku, koordinat ızgarası, kendi katmanınızdan konum haritası ve alt bilgi içeren A4 yatay bir sayfa düzeni hazırlar. Coğrafi DEM'ler yerel UTM zonuna dönüştürülür. İşlem arka planda, ilerleme ve iptal ile çalışır. İsteğe bağlı 300 dpi PNG/PDF. Diğer katmanlarınız ve seçiminiz değiştirilmez. Ek kurulum gerekmez.
+version=2.0.0
+author=Mehmet Ali Yanmaz (GeoRehber)
+email=georehber01@gmail.com
+homepage=https://georehber.com/qgis-eklentileri.html
+repository=https://github.com/georehber/qgis-location-map
+tracker=https://github.com/georehber/qgis-location-map/issues
+tags=location map, layout, print, dem, elevation, hillshade, jenks, inset map, cartography, turkey
+category=Raster
+icon=resources/icons/icon.svg
+experimental=False
+deprecated=False
+changelog=2.0.0 - Complete rewrite: background processing with progress and cancel, fast natural breaks, correct NoData and CRS handling (UTM for geographic DEMs), new A4 layout with inset map, grid and footer, exact area matching, user layers and selection left untouched, PNG/PDF export, shared GeoRehber menu, QGIS 4 support.
