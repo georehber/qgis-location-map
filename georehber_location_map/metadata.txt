@@ -1,0 +1,20 @@
+[general]
+name=GeoRehber Location Map
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+description=Creates print-ready location maps for one or many areas: elevation classes, hillshade, inset map, legend, scale and grid.
+about=Tick one or more areas (provinces, districts or any polygons) and pick a DEM. For every area the plugin clips the DEM, classifies elevation with natural breaks (Jenks), computes a hillshade and builds a print layout with title, legend, round numeric scale, scale bar, north arrow, coordinate grid, area facts, muted neighbouring areas and an inset map made from your own polygon layer. Several maps can share the same classes so they can be compared, and can be combined into one PDF. A4 or A3, landscape or portrait; classic, colour-blind friendly or black and white colours; map text in Turkish or English. DEMs in degrees or Web Mercator are reprojected to the local UTM zone. Work runs in the background with progress and cancel. Existing files are never overwritten without asking. The interface is in English and Turkish. Uses only libraries bundled with QGIS (GDAL, NumPy), no extra installs.
+    Bir veya birden çok alan (il, ilçe veya herhangi bir poligon) işaretleyin ve bir DEM seçin. Eklenti her alan için DEM'i keser, yüksekliği doğal kırılmalarla (Jenks) sınıflandırır, gölgelendirme üretir ve başlık, lejant, yuvarlak sayısal ölçek, ölçek çubuğu, yön oku, koordinat ızgarası, alan bilgisi, soluk komşu alanlar ve konum haritası içeren bir sayfa düzeni hazırlar. Haritalar karşılaştırma için aynı sınıfları kullanabilir ve tek PDF'te toplanabilir. A4 veya A3, yatay veya dikey; klasik, renk körlüğüne uygun veya siyah beyaz renkler; Türkçe veya İngilizce harita. Derece birimli veya Web Mercator DEM'ler yerel UTM zonuna dönüştürülür. Var olan dosyaların üzerine sormadan yazılmaz. Ek kurulum gerekmez.
+version=2.1.0
+author=Mehmet Ali Yanmaz (GeoRehber)
+email=georehber01@gmail.com
+homepage=https://georehber.com/qgis-eklentileri.html
+repository=https://github.com/georehber/qgis-location-map
+tracker=https://github.com/georehber/qgis-location-map/issues
+tags=location map, layout, print, dem, elevation, hillshade, jenks, inset map, cartography, turkey
+category=Raster
+icon=resources/icons/icon.svg
+experimental=False
+deprecated=False
+changelog=2.1.0 - Maps for several areas in one run, shared elevation classes for comparison, combined PDF; A4/A3 landscape and portrait; colour-blind friendly and black and white palettes; area facts, neighbouring areas, outer frame and round numeric scale on the map; map text in Turkish or English; English interface; existing files kept unless you choose to overwrite; correct coordinate labels for small areas; Web Mercator DEMs measured in UTM; warning when the DEM covers only part of an area.
+    2.0.0 - Complete rewrite: background processing with progress and cancel, fast natural breaks, correct NoData and CRS handling (UTM for geographic DEMs), new A4 layout with inset map, grid and footer, exact area matching, user layers and selection left untouched, PNG/PDF export, shared GeoRehber menu, QGIS 4 support.
